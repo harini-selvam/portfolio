@@ -167,3 +167,53 @@ if (footer) {
     footer.innerHTML = `© ${year} All Rights Reserved.`;
 
 }
+
+const typed = new Typed("#typing", {
+
+    strings: [
+        "Full Stack Developer",
+        "Problem Solver",
+        "Quick Learner"
+    ],
+
+    typeSpeed:80,
+
+    backSpeed:40,
+
+    backDelay:1000,
+
+    loop:true
+
+});
+
+const projects =
+document.querySelectorAll(".project-card");
+
+
+window.addEventListener("scroll",()=>{
+
+
+projects.forEach(project=>{
+
+
+let position =
+project.getBoundingClientRect().top;
+
+
+let screen =
+window.innerHeight;
+
+
+if(position < screen - 100){
+
+
+project.classList.add("show");
+
+
+}
+
+
+});
+
+
+});
