@@ -385,6 +385,41 @@ header{
    SKILLS
 ======================= */
 
+/* =======================
+   SKILLS CATEGORY
+======================= */
+
+
+.skills-category{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:50px;
+
+}
+
+.skill-card i{
+
+    font-size:30px;
+
+
+}
+
+.skill-box h3{
+
+    text-align:center;
+
+    font-size:1.8rem;
+
+    margin-bottom:25px;
+
+    color:#2563eb;
+
+}
+
+
 
 .skills-container{
 
@@ -402,17 +437,63 @@ header{
 
     background:#fff;
 
-    padding:25px;
+    padding:20px;
 
     text-align:center;
 
-    border-radius:10px;
+    border-radius:12px;
 
     box-shadow:0 4px 15px rgba(0,0,0,.08);
 
+    font-weight:600;
+
     transition:.3s;
 
-    font-weight:600;
+}
+
+
+
+.skill-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.skills-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+
+
+.skill-card{
+
+    background:#fff;
+
+    padding:25px 20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    text-align:center;
+
+    transition:.3s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:15px;
 
 }
 
@@ -425,7 +506,31 @@ header{
 }
 
 
+.skill-card span{
 
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+.skill-card img{
+
+    width:50px;
+
+    height:50px;
+
+    object-fit:contain;
+
+}
+
+.fa-linkedin{
+
+    color:#0A66C2;
+
+}
 
 /* =======================
    PROJECTS
