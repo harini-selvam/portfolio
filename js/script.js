@@ -217,3 +217,14 @@ project.classList.add("show");
 
 
 });
+
+function sendSMS() {
+
+    const number = "+918122035307";
+
+    const message = "Hello Harini, I visited your portfolio.";
+
+    window.location.href =
+        `sms:${number}?body=${encodeURIComponent(message)}`;
+
+}
